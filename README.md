@@ -227,4 +227,4 @@ runtime endpoints retain their existing behavior.
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`) — MIT + NO CLAUDE License.

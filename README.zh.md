@@ -172,4 +172,4 @@ web/
 订阅与评分的完整接口契约见 [docs/subscription-score-api.md](docs/subscription-score-api.md)，含出口隔离设置（`isolation_interface`、`isolation_dns`）说明。
 ## 许可证
 
-MIT
+[MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`，MIT + NO CLAUDE License）。
